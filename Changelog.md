@@ -1,6 +1,12 @@
 # Release History
 
 
+### 1.0.6 (2026-12-22)
+- [x] Dependencies update. @peter.naydenov/stack - v.3.0.2;
+- [x] Typescript 7.1.2;
+
+
+
 ### 1.0.5 ( 2024-07-25)
 - [x] Dependencies update. @peter.naydenov/stack - v.3.0.1;
 - [x] Migrate testing framework from mocha to vitest;
